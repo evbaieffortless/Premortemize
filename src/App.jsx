@@ -8,7 +8,7 @@ async function callClaude(prompt, signal) {
     headers: {
       "Content-Type": "application/json",
       "anthropic-dangerous-direct-browser-access": "true",
-    },
+},
     body: JSON.stringify({
       model: "claude-sonnet-4-20250514",
       max_tokens: 1000,
